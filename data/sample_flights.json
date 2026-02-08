@@ -1,0 +1,112 @@
+{
+  "SFO-LAX-2026-03-01": [
+    {
+      "price_usd": 89.0,
+      "segments": [
+        {
+          "origin": "SFO",
+          "destination": "LAX",
+          "depart": "2026-03-01T07:10",
+          "arrive": "2026-03-01T08:40",
+          "carrier": "AS",
+          "flight_number": "AS123"
+        }
+      ]
+    },
+    {
+      "price_usd": 129.0,
+      "segments": [
+        {
+          "origin": "SFO",
+          "destination": "LAX",
+          "depart": "2026-03-01T17:30",
+          "arrive": "2026-03-01T19:05",
+          "carrier": "UA",
+          "flight_number": "UA456"
+        }
+      ]
+    }
+  ],
+  "LAX-SFO-2026-03-05": [
+    {
+      "price_usd": 95.0,
+      "segments": [
+        {
+          "origin": "LAX",
+          "destination": "SFO",
+          "depart": "2026-03-05T09:15",
+          "arrive": "2026-03-05T10:45",
+          "carrier": "UA",
+          "flight_number": "UA789"
+        }
+      ]
+    },
+    {
+      "price_usd": 110.0,
+      "segments": [
+        {
+          "origin": "LAX",
+          "destination": "SFO",
+          "depart": "2026-03-05T18:10",
+          "arrive": "2026-03-05T19:40",
+          "carrier": "AS",
+          "flight_number": "AS321"
+        }
+      ]
+    }
+  ],
+  "SFO-LAX-2026-03-01-2026-03-05": [
+    {
+      "price_usd": 169.0,
+      "segments": [
+        {
+          "origin": "SFO",
+          "destination": "LAX",
+          "depart": "2026-03-01T08:00",
+          "arrive": "2026-03-01T09:30",
+          "carrier": "AA",
+          "flight_number": "AA111"
+        },
+        {
+          "origin": "LAX",
+          "destination": "SFO",
+          "depart": "2026-03-05T17:00",
+          "arrive": "2026-03-05T18:30",
+          "carrier": "AA",
+          "flight_number": "AA222"
+        }
+      ],
+      "notes": "Round-trip bundle fare"
+    }
+  ],
+  "SFO-PHX-2026-03-01": [
+    {
+      "price_usd": 79.0,
+      "segments": [
+        {
+          "origin": "SFO",
+          "destination": "PHX",
+          "depart": "2026-03-01T06:30",
+          "arrive": "2026-03-01T08:50",
+          "carrier": "WN",
+          "flight_number": "WN404"
+        }
+      ]
+    }
+  ],
+  "PHX-LAX-2026-03-01": [
+    {
+      "price_usd": 59.0,
+      "segments": [
+        {
+          "origin": "PHX",
+          "destination": "LAX",
+          "depart": "2026-03-01T11:00",
+          "arrive": "2026-03-01T12:10",
+          "carrier": "WN",
+          "flight_number": "WN505"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+.amadeus_credentials.json
+.amadeus_token_cache.json
+.rapidapi_credentials.json
+__pycache__/
+.venv/
